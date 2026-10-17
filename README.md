@@ -64,6 +64,10 @@ Each pass through `loop()`:
 
 The visualiser applies `rotateZ(-pitch)` and then `rotateX(roll)` to the model: grey seat, red backrest, small front castors and large rear wheels.
 
+Isometric view of the model, with lighting and magnification added for clarity (the sketch itself draws flat, unlit shapes). The wheels appear as open rings because `cylinder()` draws only the side surface, with no end caps:
+
+![Isometric view of the wheelchair model](images/isometric.png)
+
 ## Simulated output
 
 These frames were rendered from the visualiser's geometry and rotation code for fixed pitch and roll values. The coloured badge in the top-left corner was added for this documentation and is **not** part of the Processing sketch. It shows the alert tier that `checkTilt()` would choose for that pitch.
